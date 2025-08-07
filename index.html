@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brandium - Nigeria’s Ultimate Digital Agency</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+</head>
+<body>
+    <!-- Sticky CTA Button -->
+    <a href="#contact" class="sticky-cta bg-blue-600 text-white font-semibold py-3 px-6 rounded-full shadow-lg hover:bg-blue-700 transition transform hover:scale-110">Get Started</a>
+
+    <!-- Navbar -->
+    <nav class="navbar fixed top-0 w-full z-50 py-6 px-8">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="logo-placeholder">
+                <img id="brandium-logo" src="brandiumlogo.jpeg"Brandium Logo" class="h-12">
+            </div>
+            <div class="space-x-12">
+                <a href="#home" class="text-white hover:text-blue-300 font-medium text-lg">Home</a>
+                <a href="#services" class="text-white hover:text-blue-300 font-medium text-lg">Services</a>
+                <a href="#portfolio" class="text-white hover:text-blue-300 font-medium text-lg">Portfolio</a>
+                <a href="#testimonials" class="text-white hover:text-blue-300 font-medium text-lg">Testimonials</a>
+                <a href="#pricing" class="text-white hover:text-blue-300 font-medium text-lg">Pricing</a>
+                <a href="#contact" class="text-white hover:text-blue-300 font-medium text-lg">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-64 relative overflow-hidden">
+        <div class="container mx-auto text-center px-6 relative z-10">
+            <h1 class="text-6xl md:text-8xl font-extrabold mb-6 animate-hero-title font-playfair">Brandium</h1>
+            <h2 class="text-4xl md:text-6xl font-bold mb-8 animate-hero-subtitle">Your Vision, Our Mastery</h2>
+            <p class="text-xl md:text-3xl mb-12 animate-hero-text max-w-3xl mx-auto">Nigeria’s elite digital agency, transforming small businesses into iconic brands with world-class creativity and strategy.</p>
+            <a href="#contact" class="bg-blue-600 text-white font-semibold py-5 px-14 rounded-full hover:bg-blue-700 transition transform hover:scale-110">Launch Your Legacy</a>
+        </div>
+        <canvas id="particle-canvas" class="absolute inset-0"></canvas>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-blue-900 mb-16 font-playfair">Our Impact</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="stat-card">
+                    <h3 class="text-5xl font-bold text-blue-600 mb-4 counter" data-target="100">0</h3>
+                    <p class="text-lg text-gray-600">Clients Served</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="text-5xl font-bold text-blue-600 mb-4 counter" data-target="500">0</h3>
+                    <p class="text-lg text-gray-600">Campaigns Run</p>
+                </div>
+                <div class="stat-card">
+                    <h3 class="text-5xl font-bold text-blue-600 mb-4 counter" data-target="10">0</h3>
+                    <p class="text-lg text-gray-600">Awards Won</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-32 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">Our Signature Services</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Social Media Management</h3>
+                    <p class="text-gray-600">Rule the platforms with bespoke strategies for Nigerian brands.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10.5V6a3 3 0 00-3-3v0a3 3 0 00-3 3v4.5M5 8v12a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Video Ad Production</h3>
+                    <p class="text-gray-600">Cinematic ads that grip Nigeria’s vibrant audience.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Graphics Design</h3>
+                    <p class="text-gray-600">Iconic visuals—flyers, logos, carousels—that redefine your brand.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Digital Advertising</h3>
+                    <p class="text-gray-600">Laser-focused ad campaigns on Facebook, Instagram, and TikTok.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Brand Strategy Consulting</h3>
+                    <p class="text-gray-600">Craft an unforgettable identity that resonates with Nigeria.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7V4a1 1 0 011-1h16a1 1 0 011 1v3M3 14h18"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Content Calendar Planning</h3>
+                    <p class="text-gray-600">Strategic schedules to keep your audience captivated.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Voiceover & Script Writing</h3>
+                    <p class="text-gray-600">Compelling scripts and voiceovers that tell your story.</p>
+                </div>
+                <div class="service-card bg-white p-12 rounded-3xl shadow-2xl" data-tilt>
+                    <svg class="w-16 h-16 text-blue-600 mb-6 service-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg>
+                    <h3 class="text-2xl font-bold mb-4">Digital Storytelling</h3>
+                    <p class="text-gray-600">Narratives that weave your brand into Nigeria’s cultural fabric.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Teaser Section -->
+    <section id="portfolio" class="py-32 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">Our Work Speaks</h2>
+            <div class="flex justify-center mb-8">
+                <button class="portfolio-filter bg-blue-600 text-white py-2 px-6 rounded-full mx-2 hover:bg-blue-700 transition active">All</button>
+                <button class="portfolio-filter bg-gray-200 text-blue-900 py-2 px-6 rounded-full mx-2 hover:bg-blue-100 transition">Social Media</button>
+                <button class="portfolio-filter bg-gray-200 text-blue-900 py-2 px-6 rounded-full mx-2 hover:bg-blue-100 transition">Videos</button>
+                <button class="portfolio-filter bg-gray-200 text-blue-900 py-2 px-6 rounded-full mx-2 hover:bg-blue-100 transition">Graphics</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="portfolio-card bg-white rounded-2xl shadow-xl overflow-hidden" data-category="Social Media" data-tilt>
+                    <img src="brandium instagram.jpeg" alt="Social Media Campaign" class="w-full h-64 object-cover portfolio-image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Social Media Campaign</h3>
+                        <a href="https://instagram.com/p/xyz" class="text-gray-600 hover:text-blue-600">Explosive growth for a Brandium Instagram presence.</a>
+                    </div>
+                </div>
+                <div class="portfolio-card bg-white rounded-2xl shadow-xl overflow-hidden" data-category="Videos" data-tilt>
+                    <img src="" alt="Video Ad Showcase" class="w-full h-64 object-cover portfolio-image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Video Ad Showcase</h3>
+                        <a href="https://youtube.com/watch?v=abc" class="text-gray-600 hover:text-blue-600">Cinematic ad for a Nigerian startup’s product launch.</a>
+                    </div>
+                </div>
+                <div class="portfolio-card bg-white rounded-2xl shadow-xl overflow-hidden" data-category="Graphics" data-tilt>
+                    <img src="brandiumtiktok.jpeg" alt="Brand Identity Design" class="w-full h-64 object-cover portfolio-image">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">Brand Identity Design</h3>
+                        <a href="#portfolio" class="text-gray-600 hover:text-blue-600">Bold logo and visuals for a local influencer.</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12">
+                <a href="#contact" class="bg-blue-600 text-white font-semibold py-4 px-10 rounded-full hover:bg-blue-700 transition">See More Work</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">What Our Clients Say</h2>
+            <div class="testimonial-slider relative">
+                <div class="testimonial-card bg-gray-50 p-10 rounded-2xl shadow-lg" data-tilt>
+                    <p class="text-lg text-gray-600 mb-6">“Brandium turned our small business into a household name in Lagos with their killer social media strategy!”</p>
+                    <h3 class="text-xl font-bold text-blue-900">Chinedu Okoye, CEO of NaijaVibes</h3>
+                </div>
+                <div class="testimonial-card bg-gray-50 p-10 rounded-2xl shadow-lg hidden" data-tilt>
+                    <p class="text-lg text-gray-600 mb-6">“Their video ads brought our products to life. We’ve never seen such engagement!”</p>
+                    <h3 class="text-xl font-bold text-blue-900">Amaka Igwe, Founder of Amaka’s Boutique</h3>
+                </div>
+                <div class="testimonial-card bg-gray-50 p-10 rounded-2xl shadow-lg hidden" data-tilt>
+                    <p class="text-lg text-gray-600 mb-6">“The brand strategy they crafted made us stand out in a crowded market.”</p>
+                    <h3 class="text-xl font-bold text-blue-900">Tunde Afolabi, TundeTech</h3>
+                </div>
+                <button class="slider-prev absolute left-0 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-next absolute right-0 top-1/2 transform -translate-y-1/2 bg-blue-600 text-white p-3 rounded-full hover:bg-blue-700"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients/Partners Section -->
+    <section id="clients" class="py-24 bg-blue-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-blue-900 mb-16 font-playfair">Trusted By</h2>
+            <div class="flex justify-center space-x-12 flex-wrap">
+                <div class="client-logo h-16 w-32 bg-gray-200 rounded-lg"></div>
+                <div class="client-logo h-16 w-32 bg-gray-200 rounded-lg"></div>
+                <div class="client-logo h-16 w-32 bg-gray-200 rounded-lg"></div>
+                <div class="client-logo h-16 w-32 bg-gray-200 rounded-lg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">Our Journey</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-content bg-gray-50 p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">2023: Founded</h3>
+                        <p class="text-gray-600">Brandium launches with a mission to empower Nigerian brands.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content bg-gray-50 p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">2024: First Major Client</h3>
+                        <p class="text-gray-600">Signed our first big client, transforming their social media presence.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-content bg-gray-50 p-6 rounded-2xl shadow-lg">
+                        <h3 class="text-xl font-bold text-blue-900 mb-2">2025: Award-Winning</h3>
+                        <p class="text-gray-600">Won Nigeria’s Best Digital Agency Award.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AR Teaser Section -->
+    <section id="ar-teaser" class="py-24 bg-blue-50">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-blue-900 mb-16 font-playfair">Experience Our Work in AR</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Scan the QR code below with your phone to see a 3D preview of our latest campaign!</p>
+            <div class="ar-placeholder bg-gray-200 h-48 w-48 mx-auto rounded-lg"></div>
+            <p class="text-lg text-gray-600 mt-4">Coming soon: Immersive AR experiences for your brand!</p>
+        </div>
+    </section>
+
+    <!-- Client Portal Teaser Section -->
+    <section id="client-portal" class="py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-5xl font-bold text-blue-900 mb-16 font-playfair">Track Your Success</h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Our client portal lets you monitor campaign performance in real-time.</p>
+            <div class="portal-mockup bg-gray-200 h-64 w-full max-w-4xl mx-auto rounded-lg"></div>
+            <a href="#contact" class="bg-blue-600 text-white font-semibold py-4 px-10 rounded-full hover:bg-blue-700 transition mt-8">Learn More</a>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-32 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">Your Path to Glory</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <div class="pricing-card bg-white p-12 rounded-3xl shadow-2xl relative" data-tilt>
+                    <h3 class="text-3xl font-bold mb-5 text-blue-900">Starter</h3>
+                    <p class="text-lg mb-5 text-gray-600">Launch with affordable, high-impact solutions.</p>
+                    <p class="text-2xl font-bold text-blue-600">Affordable</p>
+                    <p class="text-sm text-gray-500 mb-6">Perfect for startups and small vendors.</p>
+                    <a href="#contact" class="bg-blue-600 text-white py-4 px-10 rounded-full hover:bg-blue-700 transition">Choose Starter</a>
+                    <div class="pricing-details hidden p-6 bg-gray-100 rounded-lg mt-4">
+                        <ul class="text-gray-600">
+                            <li>Social Media Management</li>
+                            <li>Basic Graphics Design</li>
+                            <li>1 Campaign</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card bg-blue-600 text-white p-12 rounded-3xl shadow-2xl relative" data-tilt>
+                    <span class="absolute top-0 right-0 bg-yellow-400 text-blue-900 px-6 py-2 rounded-bl-2xl font-bold">Most Popular</span>
+                    <h3 class="text-3xl font-bold mb-5">Pro</h3>
+                    <p class="text-lg mb-5">Scale with our powerful, balanced package.</p>
+                    <p class="text-2xl font-bold">Competitive</p>
+                    <p class="text-sm mb-6">Ideal for businesses ready to grow big.</p>
+                    <a href="#contact" class="bg-white text-blue-600 py-4 px-10 rounded-full hover:bg-gray-100 transition">Choose Pro</a>
+                    <div class="pricing-details hidden p-6 bg-blue-800 rounded-lg mt-4">
+                        <ul class="text-white">
+                            <li>All Starter Features</li>
+                            <li>Video Ad Production</li>
+                            <li>3 Campaigns</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="pricing-card bg-white p-12 rounded-3xl shadow-2xl relative" data-tilt>
+                    <h3 class="text-3xl font-bold mb-5 text-blue-900">Premium</h3>
+                    <p class="text-lg mb-5 text-gray-600">Dominate with our elite, all-in package.</p>
+                    <p class="text-2xl font-bold text-blue-600">High Value</p>
+                    <p class="text-sm text-gray-500 mb-6">For brands aiming to rule the market.</p>
+                    <a href="#contact" class="bg-blue-600 text-white py-4 px-10 rounded-full hover:bg-blue-700 transition">Choose Premium</a>
+                    <div class="pricing-details hidden p-6 bg-gray-100 rounded-lg mt-4">
+                        <ul class="text-gray-600">
+                            <li>All Pro Features</li>
+                            <li>Brand Strategy Consulting</li>
+                            <li>Unlimited Campaigns</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Media Feed Section -->
+    <section id="social-feed" class="py-24 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-5xl font-bold text-center text-blue-900 mb-16 font-playfair">Our Latest Posts</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="social-card bg-white rounded-2xl shadow-xl overflow-hidden" data-tilt>
+                    <div class="h-64 bg-gray-200"></div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Check out our latest Instagram campaign for a Lagos brand!</p>
+                    </div>
+                </div>
+                <div class="social-card bg-white rounded-2xl shadow-xl overflow-hidden" data-tilt>
+                    <div class="h-64 bg-gray-200"></div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Trending on TikTok with our bold video ads!</p>
+                    </div>
+                </div>
+                <div class="social-card bg-white rounded-2xl shadow-xl overflow-hidden" data-tilt>
+                    <div class="h-64 bg-gray-200"></div>
+                    <div class="p-6">
+                        <p class="text-gray-600">Crafting iconic visuals for Nigeria’s next big brand.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="cta-section py-40 text-white relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center relative z-10">
+            <h2 class="text-5xl font-bold mb-8 animate-hero-title font-playfair">Ready to Redefine Your Brand?</h2>
+            <p class="text-xl mb-10 animate-hero-text max-w-3xl mx-auto">Partner with Brandium to unleash your business’s true potential with Nigeria’s finest digital solutions.</p>
+            <div class="max-w-lg mx-auto bg-white p-8 rounded-2xl shadow-xl">
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" class="w-full p-4 mb-4 rounded-lg border border-gray-300 focus:border-blue-600 focus:outline-none">
+                    <input type="email" placeholder="Your Email" class="w-full p-4 mb-4 rounded-lg border border-gray-300 focus:border-blue-600 focus:outline-none">
+                    <textarea placeholder="Your Message" class="w-full p-4 mb-4 rounded-lg border border-gray-300 focus:border-blue-600 focus:outline-none" rows="5"></textarea>
+                    <button type="submit" class="bg-blue-600 text-white py-4 px-10 rounded-full hover:bg-blue-700 transition w-full">Send Message</button>
+                </form>
+            </div>
+            <div class="flex justify-center space-x-12 mb-10 mt-10">
+                <a href="https://instagram.com" target="_blank" class="text-white hover:text-blue-200 transform hover:scale-125 transition"><i class="fab fa-instagram text-4xl"></i></a>
+                <a href="https://x.com" target="_blank" class="text-white hover:text-blue-200 transform hover:scale-125 transition"><i class="fab fa-x-twitter text-4xl"></i></a>
+                <a href="https://facebook.com" target="_blank" class="text-white hover:text-blue-200 transform hover:scale-125 transition"><i class="fab fa-facebook text-4xl"></i></a>
+            </div>
+            <p class="text-xl mb-10">Call us: <a href="tel:+2341234567890" class="underline hover:text-blue-200">+234 123 456 7890</a></p>
+            <a href="mailto:info@brandium.ng" class="bg-white text-blue-900 font-semibold py-5 px-14 rounded-full hover:bg-blue-100 transition transform hover:scale-110">Let’s Make It Happen</a>
+        </div>
+        <canvas id="cta-particle-canvas" class="absolute inset-0"></canvas>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-900 text-white py-12 relative overflow-hidden">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-2xl font-bold mb-6">Stay Connected</h3>
+            <form id="newsletter-form" class="max-w-md mx-auto mb-8">
+                <div class="flex">
+                    <input type="email" placeholder="Enter your email" class="w-full p-4 rounded-l-lg border border-gray-300 focus:border-blue-600 focus:outline-none">
+                    <button type="submit" class="bg-blue-600 text-white py-4 px-6 rounded-r-lg hover:bg-blue-700 transition">Subscribe</button>
+                </div>
+            </form>
+            <div class="flex justify-center space-x-8 mb-6">
+                <a href="#home" class="text-white hover:text-blue-300">Home</a>
+                <a href="#services" class="text-white hover:text-blue-300">Services</a>
+                <a href="#portfolio" class="text-white hover:text-blue-300">Portfolio</a>
+                <a href="#pricing" class="text-white hover:text-blue-300">Pricing</a>
+                <a href="#contact" class="text-white hover:text-blue-300">Contact</a>
+            </div>
+            <p class="text-lg">&copy; 2025 Brandium. Crafting Nigeria’s boldest brands.</p>
+        </div>
+        <canvas id="footer-canvas" class="absolute inset-0"></canvas>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
